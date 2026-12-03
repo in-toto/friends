@@ -16,6 +16,7 @@ This section lists organizations or individuals who have adopted the project and
 | Palantir        | | Palantir uses in-toto to protect software integrity at enterprise scale with signed attestations, multi-ecosystem build support, offline-capable distribution, and layered verification. |
 | SLSA            |<img src="img/Adopters_logo/SLSA_logo.svg" width="50" height="50">|Supply chain Levels for Software Artifacts, or SLSA, is a framework that provides a series of requirements and controls. |
 | SolarWinds      |<img src="img/Adopters_logo/Solarwinds_Logo.png" width="50" height="50">|SolarWinds is an American company that provides information technology services and software to other companies and government agencies. |
+| Vestige | | Vestige uses in-toto Statement v1 and DSSE envelopes to sign local test runs for AI coding agents and verify proof-carrying pull requests offline in CI. |
 
 
 ## Project Integrations
